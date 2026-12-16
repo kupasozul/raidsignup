@@ -1,0 +1,158 @@
+:root {
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+}
+
+.panel {
+    width: min(100% - 32px, 420px);
+    padding: 28px;
+    border: 1px solid #374151;
+    border-radius: 12px;
+}
+
+form,
+label {
+    display: grid;
+    gap: 12px;
+}
+
+form {
+    margin: 20px 0 12px;
+}
+
+input,
+button {
+    padding: 10px 12px;
+    border: 1px solid #4b5563;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    color: black;
+    cursor: pointer;
+}
+
+button.secondary {
+    width: 100%;
+    background: transparent;
+    color: black;
+}
+
+body {
+    display: block;
+}
+
+.board {
+    width: min(100% - 32px, 960px);
+    margin: 32px auto;
+}
+
+.board-header,
+.raid-actions,
+.raid-limits {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.raid-list {
+    display: grid;
+    gap: 16px;
+}
+
+.raid-card {
+    padding: 20px;
+    border: 1px solid #374151;
+    border-radius: 12px;
+}
+
+.raid-limits,
+.raid-actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin-top: 16px;
+}
+
+.signup-form {
+    margin-top: 20px;
+}
+
+.signup-form select {
+    padding: 10px 12px;
+    border: 1px solid #4b5563;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.roster {
+    margin-top: 20px;
+}
+
+.roster-capacity {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.roster ul {
+    display: grid;
+    gap: 8px;
+    padding-left: 20px;
+}
+
+.signup-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.signup-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.error {
+    padding: 12px;
+    border: 1px solid #f87171;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .board-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .raid-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .signup-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+.admin-form {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #4b5563;
+    border-radius: 10px;
+}
+
+.admin-form .secondary {
+    width: auto;
+}
